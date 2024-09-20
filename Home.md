@@ -26,3 +26,5 @@ According to my experience the shift motor wires are swapped (motor H-L, L-H wir
 On the cars with TOD there is no air pump motor for the first differential, so it needs to "emulate". Wire this pin (M41 pin16) through a  47 ohm 5w resistor to gnd.
 ***
 On the cars with TOD there is a 2 position switch, so it needs to swap to 3 position switch, and needs to connect the 2H pin of the switch to the TCCM (M41 pin 10)
+***
+The TOD transfer case has two hall speed sensor for the forward and rear shaft. The EST has only one VR speed sensor. It needs to change the [connector](https://github.com/zolalmasi/Kia-Sorento-BL-TOD-to-EST-conversion/blob/main/transfer%20case%20connector3.jpg) from EST case to the [TOD connector](https://github.com/zolalmasi/Kia-Sorento-BL-TOD-to-EST-conversion/blob/main/transfer%20case%20connector2.jpg) to proper wiring and needs to swap the pins. Fortunatelly pins are the same and easily extractable from the connector.
