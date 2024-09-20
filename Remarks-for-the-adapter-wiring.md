@@ -1,3 +1,5 @@
+| header | remarks |
+|--------|---------|
 | M41 conn | the EST TCCM two-row connector pinout |
 | EST function | the functions of the pins | 
 | .85 | thicker wires for bigger current wires |
