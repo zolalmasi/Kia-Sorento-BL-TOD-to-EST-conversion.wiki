@@ -4,7 +4,7 @@ Welcome to the Kia-Sorento-BL-TOD-to-EST-conversion wiki!
 
 [Header description](https://github.com/zolalmasi/Kia-Sorento-BL-TOD-to-EST-conversion/wiki/Remarks-for-the-adapter-wiring)
 
-For the conversion needs an adapter cable with two connector. Female 26 pin two-row connector for the EST TCCM side. Male 18 + 12 pin connectors to connect to the car original harness. The first can be bought on aliexpress with crimpable pins or with wires. Wire color codes are maybe different from documentation. The male connector can be extracted from a TOD TCCM.
+For the conversion needs an [adapter cable](https://github.com/zolalmasi/Kia-Sorento-BL-TOD-to-EST-conversion/blob/main/adapter2.jpg) with two connector. Female 26 pin two-row connector for the EST TCCM side. Male 18 + 12 pin connectors to connect to the car original harness. The first can be bought on aliexpress with crimpable pins or with wires. Wire color codes are maybe different from documentation. The [adapter cable](https://github.com/zolalmasi/Kia-Sorento-BL-TOD-to-EST-conversion/blob/main/adapter2.jpg) can be extracted from a TOD TCCM.
 
 Need a 3 position 2H/4H/4L switch.
 
